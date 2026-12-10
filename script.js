@@ -2,10 +2,10 @@
 const productos = [
     {
         id: 1,
-        nombre: "Cargador Carga Rápida 33W Tipo C",
+        nombre: "auricular libre",
         categoria: "cargadores",
         precio: 45.00,
-        imagen: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=500&q=60"
+        imagen: "auricular_libre.png"
     },
     {
         id: 2,
@@ -157,7 +157,7 @@ checkoutBtn.addEventListener('click', () => {
     }
 
     // Reemplaza este número con el tuyo (código de país + número, sin el símbolo +)
-    const telefonoWhatsApp = "51999999999"; 
+    const telefonoWhatsApp = "51914517388"; 
     
     let mensaje = "Hola MóvilStore, me gustaría realizar el siguiente pedido:\n\n";
     let total = 0;
