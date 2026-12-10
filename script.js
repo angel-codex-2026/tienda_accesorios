@@ -9,10 +9,10 @@ const productos = [
     },
     {
         id: 2,
-        nombre: "Cable USB-C Trenzado Reforzado (2m)",
+        nombre: "Cable USB-C ",
         categoria: "cargadores",
         precio: 22.00,
-        imagen: "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?auto=format&fit=crop&w=500&q=60"
+        imagen: "cable_USB_C"
     },
     {
         id: 3,
