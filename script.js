@@ -5,14 +5,14 @@ const productos = [
         nombre: "auricular libre",
         categoria: "cargadores",
         precio: 45.00,
-        imagen: "auricular_libre.png"
+        imagen: "auricular_libre"
     },
     {
         id: 2,
-        nombre: "Cable USB-C ",
+        nombre: "cable Tipo C",
         categoria: "cargadores",
         precio: 22.00,
-        imagen: "cable_USB_C"
+        imagen: "cable_USB_C.png"
     },
     {
         id: 3,
