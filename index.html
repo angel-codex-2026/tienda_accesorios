@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MóvilStore | Accesorios y Tecnología</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de FontAwesome para el carrito y redes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra de Navegación -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-mobile-screen-button"></i> Móvil<span>Store</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="cart-icon" id="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Potencia y Protege tu Smartphone</h1>
+            <p>Cargadores de carga rápida, cables reforzados, fundas antigolpes y audio de alta fidelidad.</p>
+            <a href="#catalogo" class="btn-primary">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section id="catalogo" class="catalog-section">
+        <h2>Nuestros Accesorios</h2>
+        
+        <!-- Filtros por Categoría -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="todos">Todos</button>
+            <button class="filter-btn" data-category="cargadores">Cargadores y Cables</button>
+            <button class="filter-btn" data-category="fundas">Fundas y Micas</button>
+            <button class="filter-btn" data-category="audio">Audio y USB</button>
+        </div>
+
+        <!-- Contenedor dinámico de productos (se llena con JavaScript) -->
+        <div class="products-grid" id="products-container"></div>
+    </section>
+
+    <!-- Panel Lateral del Carrito de Compras -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-sidebar">
+            <div class="cart-header">
+                <h3>Tu Carrito</h3>
+                <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Los productos agregados aparecerán aquí -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total-price">S/ 0.00</span>
+                </div>
+                <button class="btn-checkout" id="checkout-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pie de Página -->
+    <footer id="contacto">
+        <p>&copy; 2026 MóvilStore - Todos los derechos reservados.</p>
+        <p>Envíos rápidos y garantía en todos nuestros accesorios.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
