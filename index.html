@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MóvilStore | Accesorios y Tecnología</title>
+    <title>Inversiones Huaman SAC | Accesorios y Tecnología</title>
     <link rel="stylesheet" href="styles.css">
     <!-- Iconos de FontAwesome para el carrito y redes -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -13,13 +13,14 @@
     <!-- Barra de Navegación -->
     <header class="navbar">
         <div class="logo">
-            <i class="fa-solid fa-mobile-screen-button"></i> Móvil<span>Store</span>
+            <i class="fa-solid fa-mobile-screen-button"></i> Inversiones <span>Huaman SAC</span>
         </div>
         <nav class="nav-links">
             <a href="#inicio">Inicio</a>
             <a href="#catalogo">Catálogo</a>
             <a href="#contacto">Contacto</a>
         </nav>
+        <button class="admin-open" id="admin-open" type="button"><i class="fa-solid fa-lock"></i> Administración</button>
         <div class="cart-icon" id="cart-btn">
             <i class="fa-solid fa-cart-shopping"></i>
             <span id="cart-count">0</span>
@@ -29,9 +30,10 @@
     <!-- Sección Principal (Hero) -->
     <section id="inicio" class="hero">
         <div class="hero-content">
-            <h1>Potencia y Protege tu Smartphone</h1>
-            <p>Cargadores de carga rápida, cables reforzados, fundas antigolpes y audio de alta fidelidad.</p>
-            <a href="#catalogo" class="btn-primary">Ver Productos</a>
+            <span class="hero-kicker">TECNOLOGÍA QUE TE ACOMPAÑA</span>
+            <h1>Todo para llevar tu celular <em>más lejos.</em></h1>
+            <p>Accesorios confiables, precios justos y atención cercana. Encuentra lo que necesitas para proteger, conectar y disfrutar.</p>
+            <a href="#catalogo" class="btn-primary">Explorar productos <i class="fa-solid fa-arrow-right"></i></a>
         </div>
     </section>
 
@@ -40,12 +42,7 @@
         <h2>Nuestros Accesorios</h2>
         
         <!-- Filtros por Categoría -->
-        <div class="filters">
-            <button class="filter-btn active" data-category="todos">Todos</button>
-            <button class="filter-btn" data-category="cargadores">Cargadores y Cables</button>
-            <button class="filter-btn" data-category="fundas">Fundas y Micas</button>
-            <button class="filter-btn" data-category="audio">Audio y USB</button>
-        </div>
+        <div class="filters" id="category-filters" aria-label="Filtrar por categoría"></div>
 
         <!-- Contenedor dinámico de productos (se llena con JavaScript) -->
         <div class="products-grid" id="products-container"></div>
@@ -73,10 +70,18 @@
         </div>
     </div>
 
+    <div class="admin-overlay" id="admin-overlay" aria-hidden="true">
+        <section class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+            <button class="admin-close" id="admin-close" aria-label="Cerrar">×</button>
+            <div id="admin-content"></div>
+        </section>
+    </div>
+
     <!-- Pie de Página -->
     <footer id="contacto">
-        <p>&copy; 2026 MóvilStore - Todos los derechos reservados.</p>
+        <p>&copy; 2026 Inversiones Huaman SAC - Todos los derechos reservados.</p>
         <p>Envíos rápidos y garantía en todos nuestros accesorios.</p>
+        <a class="contact-whatsapp" id="contact-whatsapp" href="https://wa.me/51999999999" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Escríbenos por WhatsApp: +51999999999</a>
     </footer>
 
     <script src="script.js"></script>
